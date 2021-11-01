@@ -4,8 +4,6 @@ Here is a roadmap to this project
 
 Done: 
 Facebook
-
-To-Do:
 Google
 Samsung
 Twitter
@@ -13,3 +11,13 @@ Yahoo
 Microsoft
 Apple
 Amazon
+Adobe
+
+
+To-Do:
+Windows
+eBay
+Skype
+YouTube
+Reddit
+Pinterest
